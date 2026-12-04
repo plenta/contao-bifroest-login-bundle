@@ -23,7 +23,7 @@ use Symfony\Component\HttpFoundation\Cookie;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 
-#[AsContentElement(type: self::TYPE, category: 'login')]
+#[AsContentElement(type: self::TYPE, category: 'bifroest')]
 class BifroestLoginController extends AbstractContentElementController
 {
     public const string TYPE = 'bifroest_login';
