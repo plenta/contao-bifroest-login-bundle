@@ -32,7 +32,7 @@
             <trans-unit id="CTE.bifroest_login.1">
                 <target>Single-Sign-On-Login</target>
             </trans-unit>
-            <trans-unit id="CTE.login">
+            <trans-unit id="CTE.bifroest">
                 <target>Login</target>
             </trans-unit>
             <trans-unit id="MSC.bifroest.changePassword">
